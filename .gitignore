@@ -32,3 +32,5 @@ reports/reporte_paquetes.xlsx
 reports/reporte_paquetes_original.xlsx
 reports/reporte_paquetes_demo.xlsx
 reports/LogiTrack_Dashboard.pbix
+
+~$*.xlsx
