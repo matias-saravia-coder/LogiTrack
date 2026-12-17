@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Entornos virtuales
+.venv/
+venv/
+
+# Variables y credenciales
+.env
+.env.*
+
+# Editores
+.vscode/
+
+# Logs
+*.log
+logs/
+
+# Pruebas
+.pytest_cache/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Datos originales
+data/paquetes.json
+
+# Informes con datos originales
+reports/reporte_paquetes.xlsx
+reports/reporte_paquetes_original.xlsx
+reports/reporte_paquetes_demo.xlsx
+reports/LogiTrack_Dashboard.pbix

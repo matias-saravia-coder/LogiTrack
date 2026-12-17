@@ -1,0 +1,29 @@
+[
+    {
+        "codigo": "DEMO-001",
+        "destino": "Córdoba",
+        "peso": 3.5,
+        "largo": 20.0,
+        "ancho": 15.0,
+        "alto": 10.0,
+        "estado": "Pendiente"
+    },
+    {
+        "codigo": "DEMO-002",
+        "destino": "Rosario",
+        "peso": 5.0,
+        "largo": 25.0,
+        "ancho": 20.0,
+        "alto": 15.0,
+        "estado": "En tránsito"
+    },
+    {
+        "codigo": "DEMO-003",
+        "destino": "Mendoza",
+        "peso": 2.5,
+        "largo": 15.0,
+        "ancho": 12.0,
+        "alto": 10.0,
+        "estado": "Entregado"
+    }
+]
