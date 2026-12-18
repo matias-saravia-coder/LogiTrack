@@ -34,3 +34,8 @@ reports/reporte_paquetes_demo.xlsx
 reports/LogiTrack_Dashboard.pbix
 
 ~$*.xlsx
+
+# Proteger informes: publicar únicamente las versiones públicas
+reports/*
+!reports/LogiTrack_Dashboard_PUBLICO.pbix
+!reports/reporte_paquetes_publico.xlsx
