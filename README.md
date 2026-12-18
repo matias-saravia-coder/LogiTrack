@@ -1,81 +1,54 @@
-# LogiTrack 1.0
-### Sistema de gestión y seguimiento logístico
+## Tecnologias utilizadas
 
-LogiTrack es una aplicación desarrollada en Python para gestionar paquetes, controlar sus estados y almacenar información logística mediante una base de datos PostgreSQL.
-
-El proyecto busca organizar la información de los envíos, facilitar su seguimiento y generar indicadores que permitan analizar la actividad logística.
-
-## Tecnologías utilizadas
-
-- **Python:** lógica de negocio y desarrollo de la aplicación.
-- **PostgreSQL:** almacenamiento y gestión de datos.
-- **SQL:** consultas y administración de la base de datos.
-- **Excel:** generación de reportes.
-- **Power BI:** visualización y análisis de indicadores.
-- **Pytest:** pruebas automatizadas.
+- Python
+- PostgreSQL
+- SQL
+- Pandas
+- Excel
+- Power BI
+- Pytest
+- Git y GitHub
 
 ## Funcionalidades principales
 
-- Registro de paquetes.
-- Consulta y búsqueda de paquetes.
-- Actualización de estados.
-- Validación de datos.
-- Cálculo de volumen y peso facturable.
+- Registro y consulta de paquetes.
+- Busqueda y filtrado de informacion.
+- Validacion de datos.
+- Control de estados de los envios.
 - Historial de cambios de estado.
-- Persistencia de información en PostgreSQL.
-- Exportación de reportes a Excel.
+- Calculo de volumen y peso volumetrico.
+- Calculo de peso facturable.
+- Persistencia mediante JSON y PostgreSQL.
+- Exportacion de reportes a Excel.
 - Dashboard interactivo en Power BI.
 
-## Análisis y reportes
+## Analisis y reportes
 
-El proyecto incorpora herramientas de análisis para visualizar información sobre:
-
-- Cantidad total de paquetes.
-- Paquetes pendientes.
-- Paquetes en tránsito.
-- Paquetes entregados.
-- Paquetes cancelados.
+El dashboard permite visualizar:
+- Cantidad de paquetes por estado.
+- Distribucion por destino.
 - Porcentaje de entregas.
-- Distribución de paquetes por destino.
+- Indicadores generales de operacion.
 
+## Datos de demostracion
 
-## Estructura del proyecto
-Aqui  presento la estructura con los archivos mas relevantes para que el proyecto pueda funcionar de forma eficiente.
+El repositorio incluye 97 registros ficticios para demostrar el funcionamiento del dashboard.
 
-LogiTrack/
-│
-├── data/
-│   └── paquetes.json
-│
-├── database/
-│   └── schema.sql
-│
-├── logs/
-│   └── logitrack.log
-│
-├── reports/
-│   ├── reporte_paquetes.xlsx
-│   ├── reporte_paquetes_demo.xlsx
-│   
-│
-├── src/
-│   ├── main.py
-│   ├── paquete.py
-│   ├── gestor_paquetes.py
-│   ├── conexion_db.py
-│   ├── repositorio_postgres.py
-│   ├── repositorio_json.py
-│   ├── configuracion_logs.py
-│   └── exportar_excel.py
-│
-└── tests/
+## Archivos publicos
 
+- reports/LogiTrack_Dashboard_PUBLICO.pbix
+- reports/reporte_paquetes_publico.xlsx
 
+## Pruebas automatizadas
+
+Ultimo resultado registrado: 33 pruebas aprobadas.
 
 ## Estado del proyecto
 
-**Versión:** 1.0
+- Version: 1.0
+- Estado: funcional.
+- Objetivo: portfolio de desarrollo de software, bases de datos y analisis de datos.
 
-**Estado:** Desarrollo funcional y etapa de documentación.
+## Autor
 
-El conjunto de datos de demostración utilizado en el dashboard contiene 100 registros, incluyendo datos ficticios para pruebas y visualización.
+Proyecto personal desarrollado con fines de aprendizaje y portfolio profesional.
